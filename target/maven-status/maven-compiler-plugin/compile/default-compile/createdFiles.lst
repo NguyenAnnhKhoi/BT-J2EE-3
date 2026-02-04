@@ -1,0 +1,4 @@
+com\example\book\controller\BookController.class
+com\example\book\service\BookService.class
+com\example\book\model\Book.class
+com\example\book\BookApplication.class
